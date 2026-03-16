@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+kafka-python
+sqlalchemy
+psycopg2-binary
+pydantic
+python-multipart
+requests
+asyncio
