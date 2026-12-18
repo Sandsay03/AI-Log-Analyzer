@@ -71,10 +71,9 @@ def get_logs(level: str = None, service: str = None):
 @router.post("/upload")
 def upload_log(payload: LogInput):
 
-    for log in payload.logs:
-        send_log({
-            "service": payload.service,
-            "message": log
-        })
+    send_log({
+        "service": payload.service,
+        "logs": payload.logs
+    })
 
     return {"status": "logs sent to kafka"}

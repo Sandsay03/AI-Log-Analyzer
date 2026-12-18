@@ -12,4 +12,4 @@ class Log(Base):
     service = Column(String)
     log_level = Column(String)
     message = Column(Text)
-    created_at = Column(DateTime, default=datetime.now(timezone.utc))
+    created_at = Column(DateTime, default=lambda: datetime.now(timezone.utc))

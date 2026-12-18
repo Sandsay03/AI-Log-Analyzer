@@ -7,7 +7,7 @@ class LogAnalyzer:
     def __init__(self):
 
         self.vectorizer = TfidfVectorizer()
-        self.model = IsolationForest(contamination=0.1) 
+        self.model = IsolationForest(contamination=0.1, random_state=42)
 
         self.trained = False
 

@@ -1,9 +1,9 @@
 fastapi
 uvicorn
 kafka-python
-sqlalchemy
+sqlalchemy>=2.0
 psycopg2-binary
 pydantic
 python-multipart
 requests
-asyncio
+scikit-learn
